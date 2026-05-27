@@ -1,0 +1,1 @@
+Intents are the underlying goals of a user's request, where explicit intents are stated directly (e.g., "book a flight"), while implicit intents are inferred from context or behavior (e.g., "it's hot in here" implying a request to turn on the AC).
